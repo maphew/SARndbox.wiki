@@ -33,16 +33,16 @@ to set “water mode.”
 ----
 ### Shader Keys used by INTPTT
 
-   F1 = Water
-   F2 = Lava
-   F3 = Snow
-   F4 = Sparkly Ice
-   F5 = Toxic Waste
-   F6 = Toggle topology
-   7 = Local flood (at cursor)
-   8 = Local dry (at cursor
-   9 = Flood all
-   0 = Dry all
+    F1 = Water
+    F2 = Lava
+    F3 = Snow
+    F4 = Sparkly Ice
+    F5 = Toxic Waste
+    F6 = Toggle topology
+     7 = Local flood (at cursor)
+     8 = Local dry (at cursor
+     9 = Flood all
+     0 = Dry all
 
 
 ### Sources

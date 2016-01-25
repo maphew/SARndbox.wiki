@@ -1,6 +1,6 @@
 ### Using
 
-   $ echo "waterAttenuation 0.99" > ~/src/SARndbox-1.6/share/SARndbox-1.6/Control.fifo
+    $ echo "waterAttenuation 0.99" > ~/src/SARndbox-1.6/share/SARndbox-1.6/Control.fifo
 
 ### Commands
 

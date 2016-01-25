@@ -31,7 +31,7 @@ to set “lava mode,” and
 to set “water mode.”
 
 ----
-Shader Keys used by INTPTT
+### Shader Keys used by INTPTT
 
    F1 = Water
    F2 = Lava

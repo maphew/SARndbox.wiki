@@ -20,6 +20,22 @@ Then save the source file. If the AR Sandbox is already running, the change will
 
 To go back to water-colored water, reverse the steps above.
 
+-----
+### Water Color Details
+    vec4 waterColor=vec4(0.0,0.0,1.0,1.0); // Blue
+
+The first three components of the vector are red, green, and blue components, each from 0.0 (off) to 1.0 (full on). The fourth component is opacity, and should be left at 1.0. To get white:
+
+    vec4 waterColor=vec4(1.0,1.0,1.0,1.0); // White
+
+Toxic waste would be:
+
+    vec4 waterColor=vec4(0.2,1.0,0.2,1.0); // Toxic waste
+
+-- Oliver, http://lakeviz.org/forums/topic/ar-sandbox-mostly-complete-few-questions-left/#post-1440
+
+-----
+
 Another option is to create two copies of the shader file, say SurfaceAddWaterColor-Water.fs and SurfaceAddWaterColor-Lava.fs, make the above changes in the second file, and then use a script on an icon or hotkey to copy either file onto the one that’s used by the Sandbox, such as
 
     $ cp SurfaceAddWaterColor-Lava.fs SurfaceAddWaterColor.fs

@@ -60,7 +60,15 @@ to set “water mode.”
      9 = Flood all
      0 = Dry all
 
+Some color settings to try (edited for brevity, you can only use one at a time):
+
+    vec4 waterColor=vec4(0.2-colorW,1.0-colorW*0.2,1.0,1.0); // Ice
+    vec4 waterColor=vec4(1.0-colorW,1.0-colorW*0.2,1.0,1.0); // Sparkly Ice
+    vec4 waterColor=vec4(1.0-colorW,0.2-colorW*0.2,1.0,1.0); // Polluted Water
+    vec4 waterColor=vec4(0.2-colorW,1.0-colorW*2.0,0.2,1.0); // Toxic Death
+
+-- INTPTT, http://lakeviz.org/forums/topic/ar-sandbox-mostly-complete-few-questions-left/#post-1461
 
 ### Sources
-- http://lakeviz.org/forums/topic/water-to-lava/ - tech details
-- http://lakeviz.org/forums/topic/ar-sandbox-mostly-complete-few-questions-left/#post-1478 - suggested keys
+- http://lakeviz.org/forums/topic/water-to-lava/
+- http://lakeviz.org/forums/topic/ar-sandbox-mostly-complete-few-questions-left/

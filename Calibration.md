@@ -1,0 +1,1 @@
+_Notes from calibration video, circa Oct 2015. The steps in the video differ from the README._

@@ -33,25 +33,33 @@ with `,`). Last number in first line is "sea level" in cm from camera, lower it
 will.
 
 Old:
-
-    Camera-space plane equation: x * (0.0310485, 0.119382, 0.992363) = -85.5875
-
+```
+Camera-space plane equation: x * (0.00404072, 0.103449, 0.994627) = -85.1394
+(             -43.192,             -29.0281,             -89.6239)
+(             45.7475,             -27.3534,             -91.3072)
+(             -44.696,              36.1103,             -96.9365)
+(             44.8658,              37.8738,             -95.8607)
+```
 New:
-
-    (0.0310485, 0.119382, 0.992363), -95.0
-
-(            -45.6926,             -31.9926,             -89.6441)
-(             43.1814,             -33.2709,             -90.5811)
-(            -44.9845,              33.5463,             -98.3027)
-(             44.3695,              32.0398,             -99.9947)
+```
+(0.00404072, 0.103449, 0.994627), -85.1394
+(             -43.192,             -29.0281,             -89.6239)
+(             45.7475,             -27.3534,             -91.3072)
+(             -44.696,              36.1103,             -96.9365)
+(             44.8658,              37.8738,             -95.8607)
+```
 
 ## Align Topography
 
-Run `CalibrateProjector`
+Run `CalibrateProjector -s 1280 800` (replace numbers with native pixel resolution of your projector). 
 
-1. to key `=` assign _R-mouse >> Capture_, and `-` to _Capture
+1. Move Calibrate window into the projector display and maximize
+2. To key `=` assign _R-mouse >> Capture_, and `-` to _Capture
 Background_
-2.  
+3. Align centre of alignment disc with the white cross-hair and press `=`. Projected circle must be green, but it doesn't have to be anywhere near the cross-hair. 
+4. The cross-hair will move, align disc and capture point again with `=`. Repeat until red cross-hair appears (after 12 times).
+
+The red cross-hairs show how close the alignment results are. Move the disc all over the sandbox work area, seeing how close the alignment is. Within 3mm is acceptable, 0 is perfect (and unlikely ;-).
 
 
 

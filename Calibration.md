@@ -1,5 +1,8 @@
 _Notes from calibration video, circa Oct 2015. Meant as a quick reference only, assumes you've already watched the video. The steps in the video differ from the README._
 
+## Calibrate Kinect
+
+Measure what the Kinect reports it sees, and write out 3D extents to box layout file.
 
 1. Mount camera, run `RawKinectViewer` and align so it covers sandbox area as best possible.
 
@@ -50,6 +53,8 @@ New:
 ```
 
 ## Align Topography
+
+Measure what the projector displays relative to what Kinect sees. The tool saves the correction matrix automatically.
 
 Run `CalibrateProjector -s 1280 800` (replace numbers with native pixel resolution of your projector). 
 

@@ -37,5 +37,7 @@ Once the sandbox is running, you can control it by writing commands to the named
 
 will immediately change the water velocity attenuation value to 0.99, which might work well for “simulating” lava.
 
+Error fromterminal: ‘Cannot read height color map ~/etc/SARndbox-1.6/xxx-HeightColorMap.cpt due to exception IO::StandardFile: Unable to open file ~/etc/SARndbox-1.6/xxx-HeightColorMap.cpt for reading due to error 2`. It turns out that home path expansion, `~` –> `/home/username`, doesn’t work and that a full path is necessary.
+
 -----
 _adapted from http://lakeviz.org/forums/topic/minor-software-update/_

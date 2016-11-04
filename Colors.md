@@ -16,7 +16,7 @@ _don't understand this part yet, see [Lava]_
 
 ### Troubleshooting
 
-`Terminated Sandbox due to exception: Sandbox::Sandbox: Format error in height color map /home/hello/sandbox/etc/vterrain01.ctp` -- not solved yet. suspect tab/space formatting
+`Terminated Sandbox due to exception: Sandbox::Sandbox: Format error in height color map /home/hello/sandbox/etc/vterrain01.ctp` -- [SOLVED] the extension must be `.cpt`
 
 
 ### Resources

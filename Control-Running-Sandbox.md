@@ -7,16 +7,16 @@
 ### Commands
 
 `waterSpeed <speed>`
-   Sets the water simulation time scale factor to <speed>, a value larger than or equal to zero.
+   Sets the water simulation time scale factor to `<speed>`, a value larger than or equal to zero.
 
 `waterMaxSteps <maxNumSteps>`
-    Sets the maximum number of water simulation steps per frame to <maxNumSteps>, an integer larger than or equal to zero.
+    Sets the maximum number of water simulation steps per frame to `<maxNumSteps>`, an integer larger than or equal to zero.
 
 `waterAttenuation <attenuation>`
-    Sets the water velocity attenuation to <attenuation>, a value larger than zero and smaller than or equal to one.
+    Sets the water velocity attenuation to `<attenuation>`, a value larger than zero and smaller than or equal to one.
 
 `colorMap <color map name>`
-    Loads a new color map from a file named <color map name>
+    Loads a new color map from a file named `<color map name>`
 
 # About Named Pipes
 _A feature introduced in SARndbox v1.6_
@@ -37,7 +37,7 @@ Once the sandbox is running, you can control it by writing commands to the named
 
 will immediately change the water velocity attenuation value to 0.99, which might work well for “simulating” lava.
 
-Error from terminal: ‘Cannot read height color map ~/etc/SARndbox-1.6/xxx-HeightColorMap.cpt due to exception IO::StandardFile: Unable to open file ~/etc/SARndbox-1.6/xxx-HeightColorMap.cpt for reading due to error 2`. It turns out that home path expansion, `~` –> `/home/username`, doesn’t work and that a full path is necessary.
+Error from terminal: `Cannot read height color map ~/etc/SARndbox-1.6/xxx-HeightColorMap.cpt due to exception IO::StandardFile: Unable to open file ~/etc/SARndbox-1.6/xxx-HeightColorMap.cpt for reading due to error 2`. It turns out that home path expansion, `~` –> `/home/username`, doesn’t work and that a full path is necessary.
 
 -----
 _adapted from http://lakeviz.org/forums/topic/minor-software-update/_

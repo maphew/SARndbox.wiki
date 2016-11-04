@@ -68,6 +68,7 @@ Some color settings to try (edited for brevity, you can only use one at a time):
     vec4 waterColor=vec4(0.2-colorW,1.0-colorW*2.0,0.2,1.0); // Toxic Death
 
 -- INTPTT, http://lakeviz.org/forums/topic/ar-sandbox-mostly-complete-few-questions-left/#post-1461
+http://www.interpretingtech.com/ARSandbox1/ARSB_Scripts.zip
 
 ### Sources
 - http://lakeviz.org/forums/topic/water-to-lava/

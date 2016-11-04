@@ -7,7 +7,8 @@ Doc Reference:http://lakeviz.org/forums/topic/installing-vrui-4-2-002-and-kinect
 Skip the "build-Ubuntu.sh" script, because we already have the required libraries etc. from last time.
 
  - Download and unpack new Kinect and Vrui packages into ~/src.
- - Make and sudo make install Vrui, then Kinect.
+ - Build Vrui first, then Kinect (`make` and `sudo make install` for each)
+
 
 
 

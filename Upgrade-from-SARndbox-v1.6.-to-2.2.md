@@ -22,7 +22,8 @@ Skip the "build-Ubuntu.sh" script, because we already have the required librarie
  - Download and unpack new Kinect and Vrui packages into ~/src.
  - Build Vrui first, then Kinect (`make` and `sudo make install` for each)
 
-
+-----
+**Update:** my hard drive died before I finished the upgrade process. When replaced I just started from clean Linux Mint 18 and SARndbox 2.2, so these notes are incomplete.
 
 
 

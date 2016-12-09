@@ -3,7 +3,7 @@ hello@sandbox ~ $ RawKinectViewer -compress 0
 Caught exception USB::Device::open: Insufficient device permissions
 ```
 
-The device manager rule file that’s installed by `make installudevrule` while building the Kinect software is only applied when new USB devices are plugged into the system, or the system is rebooted. Meaning, it will not affect the USB device nodes of a Kinect that’s already plugged in.
+The device manager rule file that’s installed by `make installudevrule` (note it's '**u**dev' not 'dev') while building the Kinect software is only applied when new USB devices are plugged into the system, or the system is rebooted. Meaning, it will not affect the USB device nodes of a Kinect that’s already plugged in.
 
 There are three alternative methods to activate the rules:
 

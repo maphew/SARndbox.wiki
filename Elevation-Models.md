@@ -6,6 +6,9 @@ _needs editing and cleanup_
 
 Sample DEM of Lake Tahoe on Oliver's web server (1.2mb): http://stout.idav.ucdavis.edu/DataSets/LakeTahoe.grid
 
+Tool to convert Arc TINs to Sandbox grid: [tin2grid](https://github.com/maphew/SARndbox/blob/master/tools/)
+
+----
 **Grid format:** two 32-bit integers (n and m, number of grid vertices in x and y) followed by four 32-bit floats defining the grid’s left, bottom, right, and top edges in some coordinate system, followed by n*m 32-bit floats defining each grid vertex’s elevation.
 
 Little-endian (Intel) byte order. First two entries are the number of columns and rows in the DEM, stored as 4-byte signed integers. Next four entries are the spatial extents of the DEM represented as a rectangle using arbitrary units and coordinate system. More precisely: left, bottom, right, and top edges, stored as 4-byte IEEE 754 standard floating-point numbers.

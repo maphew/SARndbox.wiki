@@ -73,5 +73,8 @@ Usage: SARndbox [option 1] ... [option n]
 
 Less documented options:
 
-`-vruiVerbose` to see exactly which configuration files get loaded ([ref](https://arsandbox.ucdavis.edu/forums/topic/dry-button-can-it-be-hard-set/#post-101363))
+`-vruiVerbose` see which configuration files get loaded ([ref](https://arsandbox.ucdavis.edu/forums/topic/dry-button-can-it-be-hard-set/#post-101363))
 
+`-loadInputGraph <input graph file name>` custom keyboard controls, display configurations, etc. for Vrui sub-system
+
+`-mergeConfig <configuration file path>` merge additional Vrui configuration options ([ref](https://arsandbox.ucdavis.edu/forums/topic/dry-button-can-it-be-hard-set/#post-101357))

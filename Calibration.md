@@ -62,7 +62,9 @@ Run `CalibrateProjector -s 1280 800` (replace numbers with native pixel resoluti
 2. To key `=` assign _R-mouse >> Capture_, and `-` to _Capture
 Background_
 3. Align centre of alignment disc with the white cross-hair and press `=`. Projected circle must be green, but it doesn't have to be anywhere near the cross-hair. 
-4. The cross-hair will move, align disc and capture point again with `=`. Repeat until red cross-hair appears (after 12 times).
+4. The cross-hair will move, align disc and capture point again with `=`. Repeat 5 or 6 times, until in the middle of the box.
+   - Dig a sizable hole in the sand, until the bottom is exposed. Clear all objects and press `-` to extract background plane.
+5. Continue aligning disk with white cross-hairs until red cross-hair appears (about 6 more times).
 
 The red cross-hairs show how close the alignment results are. Move the disc all over the sandbox work area, seeing how close the alignment is. Within 3mm is acceptable, 0 is perfect (and unlikely ;-).
 

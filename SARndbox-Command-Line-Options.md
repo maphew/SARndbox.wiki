@@ -71,7 +71,7 @@ Usage: SARndbox [option 1] ... [option n]
      Sets the name of a named POSIX pipe from which to read control commands
 ~~~
 
-Less documented options:
+Advanced options:
 
 `-vruiVerbose` see which configuration files get loaded ([ref](https://arsandbox.ucdavis.edu/forums/topic/dry-button-can-it-be-hard-set/#post-101363))
 

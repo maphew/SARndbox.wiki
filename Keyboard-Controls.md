@@ -118,3 +118,7 @@ cd ~/src/SARndbox-2.3
 ~~~
 
 This will print a lot of information to the console, including the names of all video outputs and monitors connected to your PC. Note the name that corresponds to your projector, and enter it in the configuration file in place of “Foo” above. Then apply the same change to the CalibrateProjector.cfg configuration file.
+
+### Sources
+
+   * https://arsandbox.ucdavis.edu/forums/topic/ar-sandbox-post-installation-setup/

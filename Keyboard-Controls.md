@@ -23,7 +23,7 @@ For more control and other options edit the `Vrui.cfg` file, see http://lakeviz.
 - http://lakeviz.org/forums/topic/dry-button-can-it-be-hard-set/
 
 -----
-##Custom configuration and key/mouse controls (Vrui v4-2)
+## Custom configuration and key/mouse controls (Vrui v4-2)
 
 There are a few additional steps one might want to do after successfully installing and calibrating the AR Sandbox software that I left out of the full installation instructions for brevity. These are minor tweaks: ensuring that CalibrateProjector and SARndbox always run in full-screen mode, automatically binding calibration or water management tools to keys, and automatically hiding the mouse cursor if the mouse isn’t moved.
 
